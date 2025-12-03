@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 100 WordPress Web Development Interview Questions & Answers</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f4f4f4;
+            line-height: 1.7;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .qa {
+            background: #fff;
+            margin-bottom: 20px;
+            padding: 15px;
+            border-left: 6px solid #0073aa;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .qa h3 {
+            color: #0073aa;
+            margin: 0;
+        }
+        .qa p {
+            margin: 10px 0 0;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Top 100 WordPress Web Development Interview Questions & Answers</h1>
+
+<!-- FULL LIST OF 100 QUESTIONS -->
+
+<div class="qa"><h3>1. What is WordPress?</h3><p>WordPress is an open-source content management system (CMS) used to build websites and blogs.</p></div>
+
+<div class="qa"><h3>2. What is the difference between WordPress.com and WordPress.org?</h3><p>WordPress.com is a hosted platform, while WordPress.org is self-hosted and provides full control.</p></div>
+
+<div class="qa"><h3>3. What is a WordPress theme?</h3><p>A theme determines your website's design, layout, and overall appearance.</p></div>
+
+<div class="qa"><h3>4. What is a WordPress plugin?</h3><p>A plugin adds features and functionality to a WordPress site.</p></div>
+
+<div class="qa"><h3>5. What is the WordPress Loop?</h3><p>The Loop is PHP code used to display posts from the WordPress database.</p></div>
+
+<div class="qa"><h3>6. What are custom post types?</h3><p>Custom post types allow you to create different content types beyond posts and pages.</p></div>
+
+<div class="qa"><h3>7. What is WP-CLI?</h3><p>WP-CLI is a command-line interface used to manage WordPress sites.</p></div>
+
+<div class="qa"><h3>8. What is a child theme?</h3><p>A child theme inherits the functionality of a parent theme and is used for customization.</p></div>
+
+<div class="qa"><h3>9. What is functions.php?</h3><p>It is a theme file where custom PHP functions, hooks, and scripts are added.</p></div>
+
+<div class="qa"><h3>10. What are WordPress hooks?</h3><p>Hooks let developers modify default WordPress behavior without altering core files.</p></div>
+
+<div class="qa"><h3>11. What is an action hook?</h3><p>Actions execute custom functions at specific points in WordPress.</p></div>
+
+<div class="qa"><h3>12. What is a filter hook?</h3><p>Filters modify data before it is displayed or stored.</p></div>
+
+<div class="qa"><h3>13. What is wp_enqueue_script()?</h3><p>It is used to properly load JavaScript files in WordPress themes and plugins.</p></div>
+
+<div class="qa"><h3>14. What is wp_enqueue_style()?</h3><p>It is used to load CSS files properly in WordPress.</p></div>
+
+<div class="qa"><h3>15. What is the WordPress REST API?</h3><p>An API that allows external applications to interact with WordPress using JSON.</p></div>
+
+<div class="qa"><h3>16. What is a shortcode?</h3><p>A shortcode is a small code snippet used to execute predefined functionality.</p></div>
+
+<div class="qa"><h3>17. What is wp-config.php?</h3><p>This file contains database credentials and critical WordPress settings.</p></div>
+
+<div class="qa"><h3>18. What is .htaccess used for in WordPress?</h3><p>It controls permalink structure and various server-level settings.</p></div>
+
+<div class="qa"><h3>19. What is a taxonomy?</h3><p>A taxonomy classifies and groups content (e.g., categories and tags).</p></div>
+
+<div class="qa"><h3>20. What is the difference between tags and categories?</h3><p>Categories are hierarchical; tags are non-hierarchical.</p></div>
+
+<div class="qa"><h3>21. How do you create a custom post type?</h3><p>Using the PHP function <code>register_post_type()</code>.</p></div>
+
+<div class="qa"><h3>22. How do you create a custom taxonomy?</h3><p>Using the <code>register_taxonomy()</code> function.</p></div>
+
+<div class="qa"><h3>23. What is WP_Query?</h3><p>A class used to query posts from the WordPress database.</p></div>
+
+<div class="qa"><h3>24. What is the difference between WP_Query and query_posts()?</h3><p>WP_Query is recommended; query_posts() alters the main query and is discouraged.</p></div>
+
+<div class="qa"><h3>25. What is get_template_part() used for?</h3><p>It loads reusable template files.</p></div>
+
+<div class="qa"><h3>26. What is the WordPress database prefix?</h3><p>Defines the prefix for WordPress tables (default is <code>wp_</code>).</p></div>
+
+<div class="qa"><h3>27. How do you improve WordPress security?</h3><p>Strong passwords, updates, security plugins, limited permissions, SSL.</p></div>
+
+<div class="qa"><h3>28. How do you optimize WordPress performance?</h3><p>Caching, image optimization, CDNs, minification, optimized hosting.</p></div>
+
+<div class="qa"><h3>29. What is a permalink?</h3><p>A URL used to link to a specific post or page.</p></div>
+
+<div class="qa"><h3>30. What is a widget?</h3><p>A widget adds content or functionality to widget-ready areas like sidebars.</p></div>
+
+<div class="qa"><h3>31. What is a sidebar?</h3><p>A widget-enabled area in themes.</p></div>
+
+<div class="qa"><h3>32. What is the WordPress template hierarchy?</h3><p>It determines which template file is used to display a page.</p></div>
+
+<div class="qa"><h3>33. What is wp_head()?</h3><p>A hook used to load scripts and metadata in the header.</p></div>
+
+<div class="qa"><h3>34. What is wp_footer()?</h3><p>A hook used to load scripts just before the closing body tag.</p></div>
+
+<div class="qa"><h3>35. What is a nonce?</h3><p>A security token that protects against CSRF attacks.</p></div>
+
+<div class="qa"><h3>36. How do you create a custom menu?</h3><p>Using <code>register_nav_menus()</code> and <code>wp_nav_menu()</code>.</p></div>
+
+<div class="qa"><h3>37. What is the difference between pages and posts?</h3><p>Pages are static; posts are time-sensitive and listed in reverse chronological order.</p></div>
+
+<div class="qa"><h3>38. What is a slug?</h3><p>A URL-friendly version of a post/page title.</p></div>
+
+<div class="qa"><h3>39. How do you migrate a WordPress site?</h3><p>Move files, export/import database, update URLs.</p></div>
+
+<div class="qa"><h3>40. What is a multisite?</h3><p>A feature that lets you run multiple sites under one WordPress installation.</p></div>
+
+<div class="qa"><h3>41. How do you enable multisite?</h3><p>Add configuration to wp-config.php and .htaccess.</p></div>
+
+<div class="qa"><h3>42. What is a theme framework?</h3><p>A base theme used to build custom themes.</p></div>
+
+<div class="qa"><h3>43. What is Gutenberg?</h3><p>The block editor introduced in WordPress 5.0.</p></div>
+
+<div class="qa"><h3>44. What are reusable blocks?</h3><p>Blocks that can be reused across posts/pages.</p></div>
+
+<div class="qa"><h3>45. What is a meta box?</h3><p>A UI component for adding metadata in the admin panel.</p></div>
+
+<div class="qa"><h3>46. What are the main WordPress database tables?</h3><p>Includes wp_posts, wp_users, wp_options, wp_terms, wp_comments, etc.</p></div>
+
+<div class="qa"><h3>47. What is a custom field?</h3><p>Additional metadata added to a post.</p></div>
+
+<div class="qa"><h3>48. How do you add custom fields?</h3><p>Using ACF plugin or <code>add_post_meta()</code>.</p></div>
+
+<div class="qa"><h3>49. What is the shortcode API?</h3><p>Allows developers to create and register shortcodes.</p></div>
+
+<div class="qa"><h3>50. What is internationalization (i18n)?</h3><p>Making WordPress themes/plugins translation-ready.</p></div>
+
+<div class="qa"><h3>51. How do you translate strings in WordPress?</h3><p>Using <code>__()</code> and <code>_e()</code> functions.</p></div>
+
+<div class="qa"><h3>52. Where are WordPress plugins stored?</h3><p>In the <code>/wp-content/plugins/</code> directory.</p></div>
+
+<div class="qa"><h3>53. Where are WordPress themes stored?</h3><p>In the <code>/wp-content/themes/</code> directory.</p></div>
+
+<div class="qa"><h3>54. Which table stores user login information?</h3><p>The <code>wp_users</code> table.</p></div>
+
+<div class="qa"><h3>55. How do you disable comments?</h3><p>From settings, screen options, or via code.</p></div>
+
+<div class="qa"><h3>56. What is WP-Cron?</h3><p>A system that handles scheduled tasks in WordPress.</p></div>
+
+<div class="qa"><h3>57. How do you schedule a cron event?</h3><p>Using <code>wp_schedule_event()</code>.</p></div>
+
+<div class="qa"><h3>58. What are rewrite rules?</h3><p>Rules that control custom URL structures.</p></div>
+
+<div class="qa"><h3>59. How do you flush rewrite rules?</h3><p>Using <code>flush_rewrite_rules()</code>.</p></div>
+
+<div class="qa"><h3>60. What is get_option()?</h3><p>Retrieves a value from the wp_options table.</p></div>
+
+<div class="qa"><h3>61. What is update_option()?</h3><p>Updates a value in wp_options.</p></div>
+
+<div class="qa"><h3>62. What is add_theme_support()?</h3><p>Enables theme features like thumbnails and custom logos.</p></div>
+
+<div class="qa"><h3>63. What are featured images?</h3><p>Images assigned as thumbnails to posts or pages.</p></div>
+
+<div class="qa"><h3>64. What is a 301 redirect?</h3><p>A permanent redirect used for SEO.</p></div>
+
+<div class="qa"><h3>65. How are redirects implemented?</h3><p>Using plugins or via .htaccess rules.</p></div>
+
+<div class="qa"><h3>66. What is wp_mail()?</h3><p>A function used to send emails through WordPress.</p></div>
+
+<div class="qa"><h3>67. How do you create a WordPress plugin?</h3><p>Create a folder with a main PHP file containing plugin header comments.</p></div>
+
+<div class="qa"><h3>68. What is the WordPress Codex?</h3><p>The official WordPress documentation.</p></div>
+
+<div class="qa"><h3>69. How do you enable debugging?</h3><p>Set <code>WP_DEBUG</code> to true in wp-config.php.</p></div>
+
+<div class="qa"><h3>70. What is WP_DEBUG_LOG?</h3><p>Logs errors to the debug.log file.</p></div>
+
+<div class="qa"><h3>71. What is minification?</h3><p>Reducing CSS/JS file size by removing unnecessary characters.</p></div>
+
+<div class="qa"><h3>72. What is a CDN?</h3><p>A Content Delivery Network that speeds up content delivery.</p></div>
+
+<div class="qa"><h3>73. What are WordPress user roles?</h3><p>Admin, Editor, Author, Contributor, Subscriber.</p></div>
+
+<div class="qa"><h3>74. How do you add a new user role?</h3><p>Using the <code>add_role()</code> function.</p></div>
+
+<div class="qa"><h3>75. What is a capability?</h3><p>A specific permission assigned to user roles.</p></div>
+
+<div class="qa"><h3>76. What is a page builder?</h3><p>A visual tool like Elementor or WPBakery used to design pages.</p></div>
+
+<div class="qa"><h3>77. What causes plugin conflicts?</h3><p>Overlapping functionality or poorly written code.</p></div>
+
+<div class="qa"><h3>78. What is sanitization?</h3><p>Cleaning user input before saving it to the database.</p></div>
+
+<div class="qa"><h3>79. What is escaping?</h3><p>Cleaning output before displaying it on the screen.</p></div>
+
+<div class="qa"><h3>80. What are sanitization functions?</h3><p>Examples: <code>sanitize_text_field()</code>, <code>sanitize_email()</code>.</p></div>
+
+<div class="qa"><h3>81. What are escaping functions?</h3><p>Examples: <code>esc_html()</code>, <code>esc_url()</code>, <code>esc_attr()</code>.</p></div>
+
+<div class="qa"><h3>82. What is versioning in WordPress?</h3><p>Adding version numbers to scripts/styles to prevent caching issues.</p></div>
+
+<div class="qa"><h3>83. What is database optimization?</h3><p>Cleaning database tables and reducing overhead.</p></div>
+
+<div class="qa"><h3>84. What is object caching?</h3><p>Storing query results in memory for faster access.</p></div>
+
+<div class="qa"><h3>85. What is the transients API?</h3><p>Stores temporary data in the database for performance.</p></div>
+
+<div class="qa"><h3>86. How do you secure wp-admin?</h3><p>Use SSL, 2FA, IP restriction, strong passwords, security plugins.</p></div>
+
+<div class="qa"><h3>87. What is a staging site?</h3><p>A development version of a live site used for testing.</p></div>
+
+<div class="qa"><h3>88. How do you back up WordPress?</h3><p>Using plugins or manually exporting files and database.</p></div>
+
+<div class="qa"><h3>89. What is a favicon?</h3><p>A small icon that represents a website in browser tabs.</p></div>
+
+<div class="qa"><h3>90. What is the customizer?</h3><p>A tool for live-editing theme settings.</p></div>
+
+<div class="qa"><h3>91. What are breadcrumbs?</h3><p>A navigation aid showing users their current location.</p></div>
+
+<div class="qa"><h3>92. How do you add breadcrumbs in WordPress?</h3><p>Using plugins or custom code.</p></div>
+
+<div class="qa"><h3>93. What is wp_reset_postdata()?</h3><p>Resets $post data after using a custom WP_Query loop.</p></div>
+
+<div class="qa"><h3>94. What is wp_list_pages()?</h3><p>A function that lists pages.</p></div>
+
+<div class="qa"><h3>95. What is wp_nav_menu()?</h3><p>A function that displays navigation menus.</p></div>
+
+<div class="qa"><h3>96. What is a theme slug?</h3><p>The folder name of the theme.</p></div>
+
+<div class="qa"><h3>97. How do you hide WordPress version?</h3><p>Remove the meta generator tag in the header.</p></div>
+
+<div class="qa"><h3>98. What is SSL?</h3><p>Secure Sockets Layer encrypts data between browser and server.</p></div>
+
+<div class="qa"><h3>99. How do you force HTTPS?</h3><p>Update URLs and add redirect rules in .htaccess.</p></div>
+
+<div class="qa"><h3>100. How do you check PHP version in WordPress?</h3><p>Using Site Health or phpinfo() on the server.</p></div>
+
+</body>
+</html>
